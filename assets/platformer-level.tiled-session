@@ -1,0 +1,36 @@
+{
+    "activeFile": "main_level.tmj",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInEditor": 4
+        },
+        ":/automap-tiles.tsx": {
+            "scaleInDock": 1
+        },
+        "main_level.tmj": {
+            "scale": 3,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 180.49999999999997,
+                "y": 276.16666666666663
+            }
+        },
+        "main_level.tmj#kenny_pixel_tilemap_packed": {
+            "scaleInDock": 1.5
+        }
+    },
+    "last.exportedFilePath": "C:/Users/jacks/CMPM 120/FinalPlatformer/assets",
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "json",
+    "openFiles": [
+        "main_level.tmj"
+    ],
+    "project": "platformer-level.tiled-project",
+    "property.type": "int",
+    "recentFiles": [
+        "main_level.tmj"
+    ]
+}
